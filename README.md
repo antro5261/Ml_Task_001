@@ -1,4 +1,4 @@
-# Ml_task_001
+# Ml_Task_001
 # Machine Learning Task 1 – Sales Prediction
 
 ## Project Overview
